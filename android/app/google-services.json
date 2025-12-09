@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "565560112116",
+    "project_id": "one-day-knot",
+    "storage_bucket": "one-day-knot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565560112116:android:044d30911f21018339bfa1",
+        "android_client_info": {
+          "package_name": "com.example.dayzip"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "565560112116-r0vg6e0c415c678ofk66nj5c482p503h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dayzip",
+            "certificate_hash": "3d64cc853fb0ecf7fca13cb1b35bcca5fc66456c"
+          }
+        },
+        {
+          "client_id": "565560112116-psenma1eldih6nhnnp63f31nq0mu5p07.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV0wtZ8bt7t_4BcuqzdFe8W5Vh6m0Hd00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "565560112116-psenma1eldih6nhnnp63f31nq0mu5p07.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

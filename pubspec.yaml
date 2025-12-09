@@ -1,0 +1,42 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- UI 및 유틸리티 ---
+  cupertino_icons: ^1.0.2
+  table_calendar: ^3.0.9      # 달력 기능
+  intl: ^0.19.0               # 날짜 포맷
+  shared_preferences: ^2.2.2  # 간단한 데이터 저장
+
+  # --- Firebase & 로그인 (호환성 검증된 버전 조합) ---
+  # 형! 이 버전들이 서로 충돌 안 나고 제일 안정적이야!
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_storage: ^11.6.0
+  google_sign_in: ^6.1.6      # v7.0 이상은 설정이 복잡해서 v6 사용!
+
+  # --- 추가 기능 (DayZip 앱 기능 구현용) ---
+  geolocator: ^14.0.2         # 위치 정보 (일반 사용자 데이터)
+  image_picker: ^1.2.1        # 갤러리 사진 가져오기
+  permission_handler: ^12.0.1 # 권한 관리
+  usage_stats: ^1.2.0         # 앱 사용 시간 통계 (AOS 전용)
+  flutter_contacts: ^1.1.9+2
+  url_launcher: ^6.3.2
+  fl_chart: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
